@@ -1,0 +1,140 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ejercicio34",
+            "request": "launch",
+            "mainClass": "ejercicio34",
+            "projectName": "seguimiento- Ejercicios_c898e30"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio12",
+            "request": "launch",
+            "mainClass": "ejercicio12",
+            "projectName": "seguimiento- Ejercicios_c898e30"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio19",
+            "request": "launch",
+            "mainClass": "ejercicio19",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio18",
+            "request": "launch",
+            "mainClass": "ejercicio18",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio17",
+            "request": "launch",
+            "mainClass": "ejercicio17",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio15",
+            "request": "launch",
+            "mainClass": "ejercicio15",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio13",
+            "request": "launch",
+            "mainClass": "ejercicio13",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio12",
+            "request": "launch",
+            "mainClass": "ejercicio12",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio11",
+            "request": "launch",
+            "mainClass": "ejercicio11",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio9",
+            "request": "launch",
+            "mainClass": "ejercicio9",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio8",
+            "request": "launch",
+            "mainClass": "ejercicio8",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio7",
+            "request": "launch",
+            "mainClass": "ejercicio7",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio6",
+            "request": "launch",
+            "mainClass": "ejercicio6",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio5",
+            "request": "launch",
+            "mainClass": "ejercicio5",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio4",
+            "request": "launch",
+            "mainClass": "ejercicio4",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio3",
+            "request": "launch",
+            "mainClass": "ejercicio3",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio1",
+            "request": "launch",
+            "mainClass": "ejercicio1",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio2",
+            "request": "launch",
+            "mainClass": "ejercicio2",
+            "projectName": "ejercicio3_fcb6453e"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
